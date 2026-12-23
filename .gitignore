@@ -1,0 +1,16 @@
+.venv/
+.venv-audit/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+!.env.example
+data/fake_job_postings.csv
+data/processed/
+models/*
+!models/stage1.joblib
+models/stage2/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo

@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "id": "CAFC-JOB",
+      "title": "Job",
+      "publisher": "Canadian Anti-Fraud Centre",
+      "url": "https://antifraudcentre-centreantifraude.ca/scams-fraudes/job-emploi-eng.htm",
+      "jurisdiction": "Canada",
+      "source_type": "Government of Canada fraud-prevention guidance",
+      "accessed_on": "2026-12-22",
+      "document": "cafc_job.md"
+    },
+    {
+      "id": "USAGOV-SCAM-REPORTING",
+      "title": "Learn where to report a scam",
+      "publisher": "USA.gov",
+      "url": "https://www.usa.gov/where-report-scams",
+      "jurisdiction": "United States",
+      "source_type": "Official U.S. government guidance",
+      "accessed_on": "2026-12-22",
+      "document": "usagov_scams.md"
+    }
+  ]
+}

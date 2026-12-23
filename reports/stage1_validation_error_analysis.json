@@ -1,0 +1,154 @@
+{
+  "data_split": "validation",
+  "test_set_used": false,
+  "threshold": 0.5296344555987669,
+  "threshold_selected_on": "validation",
+  "validation_rows": 2682,
+  "false_positive_count": 11,
+  "false_negative_count": 17,
+  "false_positive_examples": [
+    {
+      "row_index": 1727,
+      "risk_score": 0.875044,
+      "text": "Accounting Clerk $20/hr US, NJ, Newark The Accounting clerk will work in a team environment providing general clerical, accounting and office support. Primary duties will include but are not limited to: data entry (both numerical and alphabetical) , filing, bank statement reconciliation. Generating client's monthly financial statements. Handling Rebates The hours of the position are 8:00-1:00 M-F . This is an excellent entry level growth opportunity for someone with an interest in Accounting. Desired Skills/ Experience/Attributes Proven track record of dependability and reliability Experience with a 10-key calculator, Microsoft Word and Excel preferred QuickBooks knowledge a plus Interest or experience in Accounting preferred Knowledge of bank reconciliation a plus Will be responsible for General Ledger Entries Will be responsible for Handling REBATES Generating monthly financial statements Able to Work from Home . Has the ability to work in a team-oriented environment. Is dependable a"
+    },
+    {
+      "row_index": 1543,
+      "risk_score": 0.870654,
+      "text": "Customer Service US, , Our client is seeking an Customer Service with 1 plus years of experience.The ideal candidate must have-1 plus years of experience in the support role-Calendar, scheduling, correspondence, phones-Conference Planning, travel accommodations, hotel bookings, car rentals- Word, Excel and PowerPoint Able to prioritize and work independently with minimal supervisionAble to work effectively in a team environmentDetail-oriented and the ability to follow up on tasksWork effectively under pressure and maintain a positive attitudeCapable of multi-tasking, prioritizing, and managing time efficiently Health, Dental, Life and AD&amp;D Insurance, Employee Wellness and 401k #URL_c801649eeb4007728c8f41b2d6629d92c2295ff77e1f2d401d7696ce3569db63# Time Off and Holidays 0 0 0 Other Hospital & Health Care Customer Service"
+    },
+    {
+      "row_index": 930,
+      "risk_score": 0.815856,
+      "text": "DATA ENTRY CLERK SPECIALIST US, MN, South St. Paul 24900-31200 Data Entry Clerk Specialist serves to support the Director of Operatuions within the Administrative or other areas as assigned in a Deputy Registrar's office of the Department of Motor Vehicles. Support the Administrative area of the Deputy Registrar's officeData entry of dealer and client automotive applications being sent to the State of MinnesotaPerform other duties as assignedMinimum 60 words a minute and 10 key proficiency..must be approved by the State of Minnesota Salary commemsurate with experienceHealth, Dental and Vision insurance included 0 0 0 Full-time Associate High School or equivalent Government Administration Administrative"
+    },
+    {
+      "row_index": 1936,
+      "risk_score": 0.814273,
+      "text": "Accounting Clerk $15/hr US, TX, San Antonio The Accounting Clerk will work in a team environment providing general clerical, accounting and office support. Primary duties will include but are not limited to: data entry (both numerical and alphabetical) , filing, bank statement reconciliation. Generating client's monthly financial statements. Handling Rebates The hours of the position are 8:00-1:00 M-F . This is an excellent entry level growth opportunity for someone with an interest in Accounting. Training Schedule: 9:00-2:00 pm Monday-Friday for 2 weeks (Paid Training) Work schedules are based on business need and could include morning, afternoon, and evening hours. Starting pay is $15.00/hr with the opportunity to bonus based on individual and team performance Desired Skills/ Experience/Attributes Proven track record of dependability and reliability Experience with a 10-key calculator, Microsoft Word and Excel preferred QuickBooks knowledge a plus Interest or experience in Accounting"
+    },
+    {
+      "row_index": 2322,
+      "risk_score": 0.76342,
+      "text": "Medical Receptionist/Scheduler US, TX, Arlington Administrative 18500-27000 ReGenesis Counseling &amp; Assessment Center-Arlington has an immediate openings for Medical Assistant/Receptionist. We are looking for energetic, compassionate, organized and experienced candidates to join our fast-growing team. Bilingual preferred. Medical office experience required. Job DescriptionUnder general supervision, schedules appointments for patients, assist with medical/lab procedures, front end collections, and accurately complete verification of benefits.Responsible for answering phone calls and scheduling patient appointments.Conduct patient pre-certification to ensure coverage for appointments and medical/psychological care.May collect fees such as co-pays / co-insurance.Gathers insurance information and patient personal data.Demonstrates positive professional customer service in all patient, staff, and visitor contactsPerform other duties as assigned.Required SkillsRequires strong customer ski"
+    },
+    {
+      "row_index": 2356,
+      "risk_score": 0.677241,
+      "text": "Customer Service Representative US, IL, Chicago customer service 25000-35000 Since 2005, Allied Secured Benefits, a leading financial planning and insurance brokerage company, has helped thousands of clients secure their financial futures.Headquartered in Denver, Colorado, Allied Secured Benefits is an independent financial agency representing more than 20 insurance and investment companies.Allied Secured Benefits operates in more than a dozen states, and is a one-stop shop for a wide range of financial products, and is an industry expert in Protection Insurance.First located in Georgia, Allied Secured Benefits relocated to Denver, Colorado in 2012, where it continued to grow its network of agents and brokers throughout the country, as well as, add dozens of products and insurance carriers to its repertoire.Heather Carr-DavisRegional Recruiting Manager If you are passionate about helping people, you may be a good fit for our Customer Service Representative position. As a Customer Servi"
+    },
+    {
+      "row_index": 152,
+      "risk_score": 0.649493,
+      "text": "Accounts Payable Clerk US, IL, Westmont 0-0 Standard Market is a new, 33,000-square-foot, chef-driven retail food store with a strong focus on high-quality perishables across departments including produce, dairy, meat, and seafood. Additionally, the store features a complete scratch bakery, fine wine/craft beer/artisanal cheese section, full-service deli, and Standard Grill, a fast-casual restaurant, which sources its ingredients from the market itself.We are seeking a talented and motivated individual eager to take on the role of Accounts Payable Clerk.ResponsibilitiesEnsure the timely delivery and entering of invoicesReview invoices and receiving documents and code to the accounting systemFile invoices, receiving documents, and credit memosPrint and send checksReconcile company credit cardsLight account reconciliationQualificationsOrganizing and PrioritizingAttention to detail and accuracyExperience with similar clerical responsibilities preferredProficient in Excel DetailsHourly pay"
+    },
+    {
+      "row_index": 1671,
+      "risk_score": 0.61359,
+      "text": "Human Resources US, GA, Atlanta Service Coordinator II 4001-6000 Under direct supervision and general work instructions, the Service Coordinator II is responsible for a variety of duties related to customer satisfaction and support of the Our business development and delivery processes. Perform functions as outlined in the Service Coordinator I position description.Create and update placements to ensure accuracy in the systems. Enter events into the Event System.Work with corporate departments and/or local teams to resolve issues related to placements, timecards, invoices, billing, and collection activities.Facilitate resolution of payroll and/or expenses or other disbursement issues.Perform VMS related activities to include the pulling of timecards.Complete paperwork and systems setup for Independent Contractors. Provide information to IC department for validation activities.Coordinate background checks, drug screens and other pre-employment checks as required. Ensure Kforce standards"
+    },
+    {
+      "row_index": 1238,
+      "risk_score": 0.599564,
+      "text": "Assistant Manager BE The Senior Executive Assistant will work for a number of executives, among others the Partner responsible for the market unit, and will lead a team of 2 Executive Assistants.She/he will be responsible for the following tasks:As an Executive Assistant:Agenda management;Organising business trips;Organisation and follow-up of internal and client events;Follow-up of invoicing;Scanning e-mail executives;Telephone contacts with clients;Translation/formatting of documents;Organising meetingsPoint of contact for the market unit [en]ability to work very accurately;can establish priorities;can work both independently and in team;pro-active;strong organizational skills;good at multi-tasking;ability to organize, schedule and prioritize the work of other team members;ability to supervise, coach and develop skills in other team members 0 0 1 Full-time Entry level High School or equivalent Executive Office Accounting/Auditing"
+    },
+    {
+      "row_index": 2233,
+      "risk_score": 0.569095,
+      "text": "Administrative / General Office / Data Entry US, AZ, Phoenix HR 30000-40000 SalesDouble is a small but well established and fast growing national firm specializing in sales and marketing solutions for business to business industries. We have clients in a variety of industries including finance, insurance, medical, advertising, technology, and others. Do you have excellent administrative office skills and a strong focus on detail ?If so, SalesDouble might have the perfect position for you. We are currently looking for an Administrative Professional with strong MS Office skills and who enjoys doing detailed work.This position will consist of a variety of in office computer based administrative tasks including, but not limited to:Proofreading content for grammar and spellingManipulating MS Excel SpreadsheetsWorking in MS Word, PowerPoint, and Outlook Data Entry and other repetitive computer admin tasksOther office administrative tasks 2+ yrs experience doing computer based Administrative "
+    },
+    {
+      "row_index": 789,
+      "risk_score": 0.537154,
+      "text": "Controls Engineer- Programming & Debug of PLC- Automotive Environment US, , Troy Controls Engineer Job Description:Full time long term contract opening requires candidate to do programming and debugging of PLC Controls in an automotive environment. Experience on Allen Bradley Controls &amp; Control Logic is required. Some travel will be required. Required Skill:4 or more years hands on experience on PLC controlsExperience with Allen Bradley Controls &amp; Control Logic.Salary:COMPENSATION IS NEGOTIABLE along with full benefits and overtimeEducation:Minimum of a 2 year Tech degree required 0 0 0"
+    }
+  ],
+  "false_negative_examples": [
+    {
+      "row_index": 1891,
+      "risk_score": 0.032853,
+      "text": "Front-End/JavaScript Engineer ID, JW, Jakarta Frontend Workable is a product-driven software company. With thousands of enterprise users and millions in venture funding, we're building the best recruiting software in the world. A frictionless, usable, robust and highly scalable product that helps companies find and meet great people. The quality, design and usability of our software is what sets us apart from the competition. It's good to be an engineer in a company that values good engineering above all.We have a team of remarkably talented and friendly developers, a strong engineering culture and a dogged emphasis on customer-centric design. We're working on all sorts of exciting areas of application development: web, mobile, infrastructure, performance, ui/ux design, integrations with dozens of web services, API development, modern front-end frameworks, scalability, video, natural language processing, data science and usability engineering. Agile methodology and test-driven developm"
+    },
+    {
+      "row_index": 2318,
+      "risk_score": 0.103073,
+      "text": "Ninestone This group will be focused on two parts: helping to increase the sites social media strategy and conducting research on various topics and then writing up reports. I would like to see the group consist of someone with somewhat decent technical skills to work on the SEO, a marketing major/journalism major to help with the social media and writing the reports and then a Science student to research the various reports. 0 0 0"
+    },
+    {
+      "row_index": 1603,
+      "risk_score": 0.137075,
+      "text": "Urgent Requirement For The Position Technical Lead - Rhomobile Technical Mobility Lead Developer US, CA, 55-65 1. Technical Lead - Rhomobile Technical Mobility Lead Developer NOTES- In case if Rhomobile is difficult to find, Please find people with expertise in Android development with, DOJO, CSS Location: San Francisco/ San Ramon, CADuration: 1 year Required Competencies: Should have around 6-10 yrs of IT Experience- out of which minimum 2yrs as Tech Lead of Mobile ProjectsExperience in RhoMobile Platform for atleast 6 MonthsShould be experienced in Cross Platform Mobile apps.Proficiency in atleast one Native Platform \u2013 iOS or AndroidHands-on Experience essentialShould be able to lead a team and guide them in Technical challengesShould be able to estimate and plan for the various activitiesIntegration Experience with Backend Systems Essential. Out of this , SAP Integration Experience is desirableESRI ArcGIS Knowledge Essential Thanks and Regards J.SandeepTechnical RecruiterTekWissen L"
+    },
+    {
+      "row_index": 1710,
+      "risk_score": 0.142891,
+      "text": "User Experience Designer | Mobile IN, AP, Hyderabad User experience design 1234-12345 We are looking for UX Designer to help us continuously innovate and revamp our products to keep us at the top of the market. Be adept and experienced in various User Research and Usability Testing Methodologies\u00b7 Understand and Analyze User Research Data to determine UX Key Differentiators\u00b7 Conduct Usability Reviews &amp; Competitive Evaluation of Mobile Apps\u00b7 Generate User Scenarios based on domain understanding and analysis\u00b7 Define Navigation Models and Information Architecture for Mobile Apps\u00b7 Define workflows through paper prototypes, conceptual sketches or Storyboards\u00b7 Create wireframes with detailed Interactions and with a focus on Attention to Detail kill Set/Technology Skills:\u00b7 Proficient with Interaction Design Techniques, User Research Methodologies, and Usability Testing/User Feedback Gathering Techniques\u00b7 In Tune with current mobile application design trends and Interaction Patterns &amp; G"
+    },
+    {
+      "row_index": 1707,
+      "risk_score": 0.170055,
+      "text": "Resources Change Management, Process Excellence and Change Enablement Manager US, TX, Houston Change Management professionals provide knowledge and experience related to the skills, structures, tools and support mechanisms needed to manage change and to foster an environment conducive to sustaining that change.Adapts existing methods and procedures to create possible alternative solutions to moderately complex problemsUnderstands the strategic direction set by senior management as it relates to team goalsUses considerable judgment to determine solution and seeks guidance on complex problemsPrimary upward interaction is with direct supervisorMay interact with peers and/or management levels at a client and/or within AccentureDetermines methods and procedures on new assignments with guidanceDecisions often impact the team in which they resideManages small teams and/or work efforts (if in an individual contributor role) at a client or within AccentureAdditional responsibilities in at least"
+    },
+    {
+      "row_index": 913,
+      "risk_score": 0.192551,
+      "text": "Junior Project Manager ES, CT, Barcelona Descripci\u00f3n de prueba Descripci\u00f3n de prueba Descripci\u00f3n de prueba 0 0 0 Full-time Mid-Senior level Bachelor's Degree Airlines/Aviation Project Management"
+    },
+    {
+      "row_index": 2551,
+      "risk_score": 0.193239,
+      "text": "Real Services See Rohan 0 0 0"
+    },
+    {
+      "row_index": 1657,
+      "risk_score": 0.226076,
+      "text": "Technology Consultant - Outside Sales US, OH, Apply below using link#URL_00962c0bdac3ecf40b2931cbb6493290c8712818f9b055eb964210d5ecab508a#SkyNet Managed Technology Services, a leading IT consulting firmbased in Columbus, Ohio, is seeking a dynamic sales professionalwho can hunt, identify opportunities, and sell technology solutionsand professional services. This is a consultative sales positiondealing directly with a variety of business contacts from C-Levelto Administrative. Experience in selling technology serviceswill give you the advantage.Responsibilities:Actively pursue new business opportunities through prospecting,cold calling, qualifying, scheduling appointments, andnetworkingMeet or exceed targeted monthly, quarterly, and annual salesactivity and sales revenue goalsMaintain the Customer Relationship Management (CRM) database ofclient and prospect informationManage activities, leads, opportunities, and salespipelineRequirements:Bachelor's degree or equivalent preferredMinimum "
+    },
+    {
+      "row_index": 1564,
+      "risk_score": 0.247604,
+      "text": "Assistant position. The best job is waiting for you!!! AU, NSW, Sydney This is an exciting job opportunity for those who would like to an individual to join innovative company. The company is seeking an ambitious assistent's to take on the position of a Manager. Work with a young and dynamic team in a company that values aspiration and determination to succeed.Your aspiration to achieve agreed business goals and look at every opportunity to work and other services to clients will be key to your success. In return, you will be rewarded with an uncapped earning potential and have the opportunity to form part of a global and an established network of wealth management professionals, with a focus on providing commercial, corporate task. Probation Period: 1 month.Main responsibilities include: the Accounting requirements for our Dealeranalysis and communication skills. If you're ready to take on a new job or further your case management experience please send a CV - #EMAIL_0226e2f4fe7582986"
+    },
+    {
+      "row_index": 116,
+      "risk_score": 0.261437,
+      "text": "Integration Engineer with HL7 & EMR. US, TX, Plano 35-45 Location: Plano, TXDuration: 10 Months Role Description: The Integration Engineer role is responsible for working with customers and internal teams to install configure and test the HL7 Interfaces for Electronic Medical Record (EMR) and Practice Management (PM) products. The primary functions of an Integration Engineer are to configure the interface linkages at both EMR and PM customers sites and perform Data Conversions. An Integration Engineer is proficient with electronic data standards such as HL7, XML, and ANSI, TCP/IP and has proven problem solving and technical troubleshooting skills. Primary job responsibilities include: Design, document, develop, test and validate interfaces and/or conversionsDeveloping timely estimates for project deliverablesProvide interface management training to customersEnsure customer satisfaction with integration deliverables and services.Have an in depth knowledge of any Interfaces Software and "
+    },
+    {
+      "row_index": 1704,
+      "risk_score": 0.281576,
+      "text": "customer service US, FL, 32008 admin 15-19 Looking for a company that cares more about your attitude and willingness to learn than your previous experience? Trying to find part-time or full-time work that fits around YOUR schedule? Need to make some extra money? You might be looking for us. We have part time and some full time sales opportunities in both temporary and permanent capacities for college students, individuals needing extra income, recent high school graduates and others. Our sales representatives present Cutco to both new and existing customers on a low-key, one-on-one basis. We offer a minimum base pay so representatives don\u2019t feel pressured to make a sale - instead they focus on providing excellent service to their customers. We also provide those representatives who excel the opportunity to make more based on their results. Pay &amp; Work Requirements: \u2022 Excellent pay \u2022 Enjoy working with people \u2022 Must be at least 18 years of age to apply \u2022 Conditions apply We\u2019re Vector"
+    },
+    {
+      "row_index": 2077,
+      "risk_score": 0.291748,
+      "text": "Hiring for Software Web Applications Engineer US, RI, Middletown 90000-100000 Position :Software Web Applications EngineerJob Type : Full TimeJob Location : United States-Rhode Island-MiddletownUs work status required : EAD ,Green Card,US Citizens Job Requirements:\u2022 Minimum of five years recent experience in object oriented programming of desktop, mobile and web applications is required\u2022 Minimum of three years recent experience programming web applications using PHP, Javascript, HTML5, JQuery, JSON, XML is required. \u2022 Minimum of three years recent experience programming in Java or .Net required\u2022 Experienced with Ruby, Rails, Sinatra, GIT, Hiroku/AWS, MySql, PostgreSQL, UnitTest, JBuilder &amp; Passenger.\u2022 Experienced with full software development life cycle including estimation, requirements gathering, design, Test Driven Development (TDD), build and test automation, release configuration, etc.\u2022 Experienced with Linux, Windows and MacOS operating systems.\u2022 Small embedded system and em"
+    },
+    {
+      "row_index": 2098,
+      "risk_score": 0.310637,
+      "text": "Engineering Senior Supervisor, Livonia, MI US, MI, Livonia Responsible for leading a small team of engineers focused on the design and development of A-surface (in mold decorative, paint laser and etch) design and development projects. Provide technical expertise on surface decorating industry trends, customer styling and how it applies to products. Participate in customer presentations and design reviews. Manage technical materials requests. Propose materials (resins and lubricants) for BCS applications and set up of global surface, resin, and lubrication specifications. Evaluate applications for cost effective polymers and additives. Support the Global VAVE team in identifying alternate cost effective material recommendations. Consult with resin suppliers for VAVE alternatives. Research cost effective resins supplier\u2019s for their automotive approvals and assist with information for approval of resins. Bachelor degree in Engineering required. Chemical Engineering preferred. Minimum 10 "
+    },
+    {
+      "row_index": 992,
+      "risk_score": 0.327021,
+      "text": "Senior JavaScript Developer US, IN, Bloomington Product Development RideAmigos is hiring a senior level JavaScript developer to work with us on our \"cloud-based\" software as a service offering. We are a rapidly growing company working on innovation in the transportation space. In short, we do cool things.This position is on-site with flexible hours. You will be working on our platform, applying your skills and experience to every aspect of our product. Everything from tooling, server-side development, mobile development, data warehousing, analytics, and more will all be part of your life here at RideAmigos.Consider this your chance to be bold and make a dent in the world. This position is for a senior developer focused in JavaScript development with the requisite experience.Here's basically what we are looking for:Experience: JavaScript, HTML, CSS, #URL_a58bd7bd48420a1f4774598bc5f1451bdcc79baee91a357c1d69e8aede501d73#, AngularJS, MongoDB, Elasticsearch, ArcGIS, GIS, \"big data\", user ex"
+    },
+    {
+      "row_index": 1782,
+      "risk_score": 0.379135,
+      "text": "sales Associate US, NY, New York Sales SALES ASSOCIATES - CHANGE YOUR LIFE Unemployed, underemployed or unhappy because of todays changed economy? Learn to take control of your life. We offer a Multi Award winning, accredited Success Education Program and we require talented sales professionals to keep up with the demands of those products in the market place.While no experience is necessary, as we offer full training to qualified candidates, it will be important that you conduct yourself in a professional and positive manner. Influence what you achieve. Start now. Change your Life. We will give you the tools to succeed. I look forward to working with you on your next journey. Reach out to me on #URL_fb7cb83b9083b915f641adaee11f90f212874ba9f2d3acbda21d19d45bdcfec2# and I will come back to you as soon as you send your details. 0 0 0"
+    },
+    {
+      "row_index": 1295,
+      "risk_score": 0.485497,
+      "text": "Administrative Manager US, KY, Louisville Client Services 30000-42000 This position is a full-time, salaried position with a generous benefits package and the potential for individual and company performance-based bonuses.The Administrative Manager (Admin) will perform a wide range of reception and administrative duties in addition to providing operational support for the company\u2019s VP of Client Service. As a skilled communicator, the Admin must be able to exercise good judgment and discretion in a variety of situations with internal and external constituencies. Above all other duties and responsibilities, the administrative professional selected for this position will be responsible for promoting a culture of delightful service that reflects the high standards of professionalism and care our clients and stakeholders deserve.The Admin will often be the first person at the firm with whom each client and team member interacts every day so, in addition to a high level of experience in admi"
+    },
+    {
+      "row_index": 27,
+      "risk_score": 0.488909,
+      "text": "Administrative Assistant US, MI, DEARBORN Administrative 25000-40000 With decades of experience and more than 5000 industry experts in 51 countries, MSX International serves as a perpetual pioneer, opening new roads in the retail network and human capital solutions spaces. Leveraging our expertise in the passionate pursuit of outstanding results, we are adept at bringing innovative solutions to our customers and their complex challenges.Through our industry experience, leading talent, cutting-edge technologies and best practices, we\u2019re serving your business needs to help you achieve your goals. Our dedicated team is committed to making your business more efficient, cost-effective, profitable and successful. We have been an innovator in the automotive industry for more than half a century and have created a company that identifies and maximizes opportunities to effectively solve problems and deliver comprehensive business strategies that give you the competitive advantage. MSX Internati"
+    }
+  ],
+  "analysis_method": "Predictions use the validation-selected threshold. False positives are real negatives predicted as fake; false negatives are real fake postings predicted as legitimate."
+}

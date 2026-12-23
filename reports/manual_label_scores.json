@@ -1,0 +1,21 @@
+{
+  "sheet": "C:\\Users\\jmiru\\OneDrive\\Documents\\JobGuard\\evaluation\\manual_labeling_sheet.csv",
+  "sheet_modified": false,
+  "example_count": 30,
+  "retrieval": {
+    "status": "awaiting_manual_relevant_source_labels",
+    "n": 0,
+    "precision_at_k": null,
+    "recall_at_k": null
+  },
+  "explanation_support": {
+    "status": "awaiting_manual_labels",
+    "n": 0,
+    "yes_rate": null
+  },
+  "citation_correctness": {
+    "status": "awaiting_manual_labels",
+    "n": 0,
+    "yes_rate": null
+  }
+}

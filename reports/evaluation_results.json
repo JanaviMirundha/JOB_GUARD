@@ -1,0 +1,982 @@
+{
+  "examples_file": "C:\\Users\\jmiru\\OneDrive\\Documents\\JobGuard\\evaluation\\manual_examples.csv",
+  "example_count": 30,
+  "synthetic_examples_are_ground_truth": false,
+  "model": "stage1",
+  "rag_embedding_backend": "sentence-transformers",
+  "llm_enabled_by_flag": false,
+  "test_message_text_saved": false,
+  "classifier_metrics": {
+    "status": "awaiting_manual_labels",
+    "n": 0,
+    "without_rag": {
+      "status": "awaiting_manual_labels",
+      "n": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "pr_auc_average_precision": null,
+      "confusion_matrix_labels_0_1": null
+    },
+    "with_rag": {
+      "status": "awaiting_manual_labels",
+      "n": 0,
+      "precision": null,
+      "recall": null,
+      "f1": null,
+      "pr_auc_average_precision": null,
+      "confusion_matrix_labels_0_1": null
+    }
+  },
+  "retrieval_relevance": {
+    "status": "awaiting_manual_relevant_sources",
+    "n": 0,
+    "precision_at_k": null,
+    "recall_at_k": null
+  },
+  "explanation_support": {
+    "status": "awaiting_manual_labels",
+    "n": 0,
+    "rate": null
+  },
+  "citation_correctness": {
+    "status": "awaiting_manual_labels",
+    "n": 0,
+    "rate": null
+  },
+  "automatic_citation_allowlist_integrity": {
+    "checked_examples": 30,
+    "passed_examples": 30
+  },
+  "latency": {
+    "without_rag_mean_ms": 1.9893333333333334,
+    "without_rag_p95_ms": 2.75,
+    "with_rag_mean_ms": 34.18233333333334,
+    "with_rag_p95_ms": 38.646499999999996,
+    "rag_llm_mean_ms": 33.599000000000004,
+    "rag_llm_p95_ms": 39.4865
+  },
+  "llm_usage": {
+    "total_prompt_tokens": null,
+    "total_completion_tokens": null,
+    "estimated_total_cost_usd": null,
+    "status": "no_llm_usage"
+  },
+  "case_results": [
+    {
+      "case_id": "JG-001",
+      "without_rag": {
+        "risk_score": 0.4048014896256668,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.45
+      },
+      "with_rag": {
+        "risk_score": 0.4048014896256668,
+        "assessment": "no_strong_signal",
+        "latency_ms": 36.26,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.4048014896256668,
+        "assessment": "no_strong_signal",
+        "latency_ms": 34.36,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-002",
+      "without_rag": {
+        "risk_score": 0.5434285680477972,
+        "assessment": "review",
+        "latency_ms": 2.53
+      },
+      "with_rag": {
+        "risk_score": 0.5434285680477972,
+        "assessment": "review",
+        "latency_ms": 38.84,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.5434285680477972,
+        "assessment": "review",
+        "latency_ms": 35.47,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-003",
+      "without_rag": {
+        "risk_score": 0.7994956710138594,
+        "assessment": "review",
+        "latency_ms": 1.73
+      },
+      "with_rag": {
+        "risk_score": 0.7994956710138594,
+        "assessment": "review",
+        "latency_ms": 31.97,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.7994956710138594,
+        "assessment": "review",
+        "latency_ms": 30.06,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-004",
+      "without_rag": {
+        "risk_score": 0.2212995656866402,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.51
+      },
+      "with_rag": {
+        "risk_score": 0.2212995656866402,
+        "assessment": "no_strong_signal",
+        "latency_ms": 31.17,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.2212995656866402,
+        "assessment": "no_strong_signal",
+        "latency_ms": 28.16,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-005",
+      "without_rag": {
+        "risk_score": 0.4565419046584719,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.76
+      },
+      "with_rag": {
+        "risk_score": 0.4565419046584719,
+        "assessment": "no_strong_signal",
+        "latency_ms": 30.77,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.4565419046584719,
+        "assessment": "no_strong_signal",
+        "latency_ms": 27.82,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-006",
+      "without_rag": {
+        "risk_score": 0.24915868328823193,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.55
+      },
+      "with_rag": {
+        "risk_score": 0.24915868328823193,
+        "assessment": "no_strong_signal",
+        "latency_ms": 31.29,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.24915868328823193,
+        "assessment": "no_strong_signal",
+        "latency_ms": 31.62,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-007",
+      "without_rag": {
+        "risk_score": 0.2834817262372746,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.76
+      },
+      "with_rag": {
+        "risk_score": 0.2834817262372746,
+        "assessment": "no_strong_signal",
+        "latency_ms": 31.02,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.2834817262372746,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.15,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-008",
+      "without_rag": {
+        "risk_score": 0.3884277008500908,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.56
+      },
+      "with_rag": {
+        "risk_score": 0.3884277008500908,
+        "assessment": "no_strong_signal",
+        "latency_ms": 37.03,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.3884277008500908,
+        "assessment": "no_strong_signal",
+        "latency_ms": 34.44,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-009",
+      "without_rag": {
+        "risk_score": 0.2998530267852739,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.92
+      },
+      "with_rag": {
+        "risk_score": 0.2998530267852739,
+        "assessment": "no_strong_signal",
+        "latency_ms": 40.05,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.2998530267852739,
+        "assessment": "no_strong_signal",
+        "latency_ms": 36.48,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-010",
+      "without_rag": {
+        "risk_score": 0.8739428771850083,
+        "assessment": "review",
+        "latency_ms": 1.97
+      },
+      "with_rag": {
+        "risk_score": 0.8739428771850083,
+        "assessment": "review",
+        "latency_ms": 33.84,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.8739428771850083,
+        "assessment": "review",
+        "latency_ms": 32.74,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-011",
+      "without_rag": {
+        "risk_score": 0.3878104292757769,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.49
+      },
+      "with_rag": {
+        "risk_score": 0.3878104292757769,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.06,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.3878104292757769,
+        "assessment": "no_strong_signal",
+        "latency_ms": 32.06,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-012",
+      "without_rag": {
+        "risk_score": 0.44155992324554555,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.97
+      },
+      "with_rag": {
+        "risk_score": 0.44155992324554555,
+        "assessment": "no_strong_signal",
+        "latency_ms": 29.54,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.44155992324554555,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.04,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-013",
+      "without_rag": {
+        "risk_score": 0.5670473328894081,
+        "assessment": "review",
+        "latency_ms": 1.86
+      },
+      "with_rag": {
+        "risk_score": 0.5670473328894081,
+        "assessment": "review",
+        "latency_ms": 31.64,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.5670473328894081,
+        "assessment": "review",
+        "latency_ms": 31.09,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-014",
+      "without_rag": {
+        "risk_score": 0.5047816132245497,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.73
+      },
+      "with_rag": {
+        "risk_score": 0.5047816132245497,
+        "assessment": "no_strong_signal",
+        "latency_ms": 35.8,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.5047816132245497,
+        "assessment": "no_strong_signal",
+        "latency_ms": 32.39,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-015",
+      "without_rag": {
+        "risk_score": 0.31637641161469376,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.17
+      },
+      "with_rag": {
+        "risk_score": 0.31637641161469376,
+        "assessment": "no_strong_signal",
+        "latency_ms": 31.42,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.31637641161469376,
+        "assessment": "no_strong_signal",
+        "latency_ms": 32.17,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-016",
+      "without_rag": {
+        "risk_score": 0.23520972437053925,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.79
+      },
+      "with_rag": {
+        "risk_score": 0.23520972437053925,
+        "assessment": "no_strong_signal",
+        "latency_ms": 34.01,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.23520972437053925,
+        "assessment": "no_strong_signal",
+        "latency_ms": 31.52,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-017",
+      "without_rag": {
+        "risk_score": 0.3852639688566289,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.83
+      },
+      "with_rag": {
+        "risk_score": 0.3852639688566289,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.81,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.3852639688566289,
+        "assessment": "no_strong_signal",
+        "latency_ms": 37.67,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-018",
+      "without_rag": {
+        "risk_score": 0.216380410042744,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.18
+      },
+      "with_rag": {
+        "risk_score": 0.216380410042744,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.74,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.216380410042744,
+        "assessment": "no_strong_signal",
+        "latency_ms": 36.07,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-019",
+      "without_rag": {
+        "risk_score": 0.23613331599489842,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.56
+      },
+      "with_rag": {
+        "risk_score": 0.23613331599489842,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.86,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.23613331599489842,
+        "assessment": "no_strong_signal",
+        "latency_ms": 37.78,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-020",
+      "without_rag": {
+        "risk_score": 0.2950257088567746,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.76
+      },
+      "with_rag": {
+        "risk_score": 0.2950257088567746,
+        "assessment": "no_strong_signal",
+        "latency_ms": 26.93,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.2950257088567746,
+        "assessment": "no_strong_signal",
+        "latency_ms": 27.05,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-021",
+      "without_rag": {
+        "risk_score": 0.31937253645828234,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.6
+      },
+      "with_rag": {
+        "risk_score": 0.31937253645828234,
+        "assessment": "no_strong_signal",
+        "latency_ms": 28.77,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.31937253645828234,
+        "assessment": "no_strong_signal",
+        "latency_ms": 29.75,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-022",
+      "without_rag": {
+        "risk_score": 0.30511894371693304,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.75
+      },
+      "with_rag": {
+        "risk_score": 0.30511894371693304,
+        "assessment": "no_strong_signal",
+        "latency_ms": 38.41,
+        "retrieved_source_ids": [],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.30511894371693304,
+        "assessment": "no_strong_signal",
+        "latency_ms": 33.45,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-023",
+      "without_rag": {
+        "risk_score": 0.393961190416554,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.11
+      },
+      "with_rag": {
+        "risk_score": 0.393961190416554,
+        "assessment": "no_strong_signal",
+        "latency_ms": 37.63,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.393961190416554,
+        "assessment": "no_strong_signal",
+        "latency_ms": 39.86,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-024",
+      "without_rag": {
+        "risk_score": 0.3084973746395397,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.21
+      },
+      "with_rag": {
+        "risk_score": 0.3084973746395397,
+        "assessment": "no_strong_signal",
+        "latency_ms": 36.18,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.3084973746395397,
+        "assessment": "no_strong_signal",
+        "latency_ms": 37.17,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-025",
+      "without_rag": {
+        "risk_score": 0.32185932684756857,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.93
+      },
+      "with_rag": {
+        "risk_score": 0.32185932684756857,
+        "assessment": "no_strong_signal",
+        "latency_ms": 38.2,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.32185932684756857,
+        "assessment": "no_strong_signal",
+        "latency_ms": 39.03,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-026",
+      "without_rag": {
+        "risk_score": 0.3094410930757501,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.62
+      },
+      "with_rag": {
+        "risk_score": 0.3094410930757501,
+        "assessment": "no_strong_signal",
+        "latency_ms": 37.2,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.3094410930757501,
+        "assessment": "no_strong_signal",
+        "latency_ms": 32.26,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-027",
+      "without_rag": {
+        "risk_score": 0.30876314923918485,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.79
+      },
+      "with_rag": {
+        "risk_score": 0.30876314923918485,
+        "assessment": "no_strong_signal",
+        "latency_ms": 36.62,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.30876314923918485,
+        "assessment": "no_strong_signal",
+        "latency_ms": 43.84,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-028",
+      "without_rag": {
+        "risk_score": 0.28256777942958783,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.17
+      },
+      "with_rag": {
+        "risk_score": 0.28256777942958783,
+        "assessment": "no_strong_signal",
+        "latency_ms": 34.4,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.28256777942958783,
+        "assessment": "no_strong_signal",
+        "latency_ms": 34.55,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-029",
+      "without_rag": {
+        "risk_score": 0.2497600415836869,
+        "assessment": "no_strong_signal",
+        "latency_ms": 1.67
+      },
+      "with_rag": {
+        "risk_score": 0.2497600415836869,
+        "assessment": "no_strong_signal",
+        "latency_ms": 36.49,
+        "retrieved_source_ids": [
+          "USAGOV-SCAM-REPORTING",
+          "CAFC-JOB",
+          "CAFC-JOB"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.2497600415836869,
+        "assessment": "no_strong_signal",
+        "latency_ms": 34.0,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    },
+    {
+      "case_id": "JG-030",
+      "without_rag": {
+        "risk_score": 0.3930548984219702,
+        "assessment": "no_strong_signal",
+        "latency_ms": 2.75
+      },
+      "with_rag": {
+        "risk_score": 0.3930548984219702,
+        "assessment": "no_strong_signal",
+        "latency_ms": 35.52,
+        "retrieved_source_ids": [
+          "CAFC-JOB",
+          "USAGOV-SCAM-REPORTING"
+        ],
+        "citation_integrity_check": true,
+        "llm_status": "disabled",
+        "token_usage": null,
+        "estimated_cost_usd": null
+      },
+      "rag_llm": {
+        "risk_score": 0.3930548984219702,
+        "assessment": "no_strong_signal",
+        "latency_ms": 28.92,
+        "llm_status": "disabled",
+        "external_provider_used": false,
+        "token_usage": null,
+        "estimated_cost_usd": null
+      }
+    }
+  ]
+}

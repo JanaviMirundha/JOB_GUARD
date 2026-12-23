@@ -1,0 +1,45 @@
+{
+  "data_file": "data\\fake_job_postings.csv",
+  "rows_before_cleaning": 17880,
+  "duplicate_rows_removed": 0,
+  "rows_after_cleaning": 17880,
+  "class_counts": {
+    "0": 17014,
+    "1": 866
+  },
+  "split_sizes": {
+    "train": 12516,
+    "validation": 2682,
+    "test": 2682
+  },
+  "split_class_counts": {
+    "train": {
+      "0": 11910,
+      "1": 606
+    },
+    "validation": {
+      "0": 2552,
+      "1": 130
+    },
+    "test": {
+      "0": 2552,
+      "1": 130
+    }
+  },
+  "random_state": 42,
+  "threshold_selection": "max fake-class F1 on validation split",
+  "threshold": 0.5296344555987669,
+  "validation_metrics_at_selected_threshold": {
+    "precision": 0.9112903225806451,
+    "recall": 0.8692307692307693,
+    "f1": 0.889763779527559,
+    "pr_auc_average_precision": 0.9015730268268958
+  },
+  "test_metrics_at_selected_threshold": {
+    "precision": 0.8888888888888888,
+    "recall": 0.8615384615384616,
+    "f1": 0.875,
+    "pr_auc_average_precision": 0.9316505993991558
+  },
+  "pr_auc_definition": "average precision from fake-class probability scores"
+}
